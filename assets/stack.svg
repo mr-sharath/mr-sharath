@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="160" viewBox="0 0 880 160" font-family="'JetBrains Mono','Fira Code',ui-monospace,Menlo,monospace">
+  <rect width="880" height="160" fill="#0A0C10"/>
+  <rect x="0.5" y="0.5" width="879" height="159" fill="none" stroke="#30363D"/>
+
+  <g transform="translate(28, 34)">
+    <text x="0" y="0" font-size="10.5" font-weight="700" fill="#FCD34D" letter-spacing="1.5">AGENTIC AI &amp; LLMS</text>
+    <text x="0" y="26" font-size="12" fill="#E6EDF3">LangGraph · LangChain</text>
+    <text x="0" y="48" font-size="12" fill="#E6EDF3">MCP Servers · ReAct</text>
+    <text x="0" y="70" font-size="12" fill="#E6EDF3">Hybrid RAG · PEFT / LoRA</text>
+    <text x="0" y="92" font-size="12" fill="#8B949E">RAGAS · LangSmith</text>
+  </g>
+
+  <g transform="translate(248, 34)">
+    <text x="0" y="0" font-size="10.5" font-weight="700" fill="#3FB950" letter-spacing="1.5">ML &amp; DEEP LEARNING</text>
+    <text x="0" y="26" font-size="12" fill="#E6EDF3">PyTorch · HuggingFace</text>
+    <text x="0" y="48" font-size="12" fill="#E6EDF3">Llama-3 · Whisper · LLaVA</text>
+    <text x="0" y="70" font-size="12" fill="#E6EDF3">GNNs · Deep RL · XGBoost</text>
+    <text x="0" y="92" font-size="12" fill="#8B949E">Scikit-learn · Optuna</text>
+  </g>
+
+  <g transform="translate(468, 34)">
+    <text x="0" y="0" font-size="10.5" font-weight="700" fill="#D97706" letter-spacing="1.5">BACKEND &amp; VECTOR</text>
+    <text x="0" y="26" font-size="12" fill="#E6EDF3">Python · FastAPI · TS</text>
+    <text x="0" y="48" font-size="12" fill="#E6EDF3">PostgreSQL · pgvector</text>
+    <text x="0" y="70" font-size="12" fill="#E6EDF3">BigQuery · Redis · Neo4j</text>
+    <text x="0" y="92" font-size="12" fill="#8B949E">Next.js · React · Gradio</text>
+  </g>
+
+  <g transform="translate(688, 34)">
+    <text x="0" y="0" font-size="10.5" font-weight="700" fill="#E6EDF3" letter-spacing="1.5">CLOUD &amp; DEVOPS</text>
+    <text x="0" y="26" font-size="12" fill="#E6EDF3">AWS · Azure · GCP</text>
+    <text x="0" y="48" font-size="12" fill="#E6EDF3">Docker · GitHub Actions</text>
+    <text x="0" y="70" font-size="12" fill="#E6EDF3">Playwright · CI/CD</text>
+    <text x="0" y="92" font-size="12" fill="#8B949E">Vercel · Railway · Render</text>
+  </g>
+</svg>

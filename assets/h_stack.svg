@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="36" viewBox="0 0 880 36" font-family="'JetBrains Mono','Fira Code',ui-monospace,Menlo,monospace">
+  <rect width="880" height="36" fill="#050505"/>
+  <line x1="0" y1="28" x2="880" y2="28" stroke="#30363D" stroke-width="1"/>
+  <text x="4" y="20" font-size="12" font-weight="700" fill="#FCD34D" letter-spacing="1.5">~/stack <tspan fill="#6E7681" font-weight="400">— core engineering capabilities</tspan></text>
+</svg>

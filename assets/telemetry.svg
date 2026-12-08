@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="128" viewBox="0 0 880 128" font-family="'JetBrains Mono','Fira Code',ui-monospace,Menlo,monospace">
+  <rect width="880" height="128" fill="#0A0C10"/>
+  <rect x="0.5" y="0.5" width="879" height="127" fill="none" stroke="#30363D"/>
+
+  <!-- Left: 5 Real Contributor Stats -->
+  <text x="24" y="46" font-family="system-ui,sans-serif" font-size="26" font-weight="900" fill="#FCD34D">38</text>
+  <text x="24" y="66" font-size="10" fill="#8B949E">REPOS</text>
+
+  <text x="112" y="46" font-family="system-ui,sans-serif" font-size="26" font-weight="900" fill="#3FB950">73</text>
+  <text x="112" y="66" font-size="10" fill="#8B949E">COMMITS (1Y)</text>
+
+  <text x="220" y="46" font-family="system-ui,sans-serif" font-size="26" font-weight="900" fill="#E6EDF3">20</text>
+  <text x="220" y="66" font-size="10" fill="#8B949E">ACTIVE DAYS</text>
+
+  <text x="328" y="46" font-family="system-ui,sans-serif" font-size="26" font-weight="900" fill="#F59E0B">13</text>
+  <text x="328" y="66" font-size="10" fill="#8B949E">PEAK DAY</text>
+
+  <text x="412" y="46" font-family="system-ui,sans-serif" font-size="26" font-weight="900" fill="#E6EDF3">4</text>
+  <text x="412" y="66" font-size="10" fill="#8B949E">STARS</text>
+
+  <!-- Right: Language Bar -->
+  <text x="492" y="34" font-size="10" font-weight="700" fill="#8B949E" letter-spacing="1.5">LANGUAGE DISTRIBUTION</text>
+  <rect x="492" y="48" width="364" height="8" rx="4" fill="#161B22"/>
+  <rect x="492" y="48" width="206" height="8" rx="4" fill="#FCD34D"/>
+  <rect x="698" y="48" width="73" height="8" fill="#3FB950"/>
+  <rect x="771" y="48" width="48" height="8" fill="#D97706"/>
+  <rect x="819" y="48" width="37" height="8" rx="4" fill="#8B949E"/>
+
+  <text x="492" y="84" font-size="10.5" fill="#FCD34D">● Python (17)</text>
+  <text x="598" y="84" font-size="10.5" fill="#3FB950">● Jupyter (6)</text>
+  <text x="702" y="84" font-size="10.5" fill="#D97706">● JS/TS (3)</text>
+  <text x="794" y="84" font-size="10.5" fill="#8B949E">● Web/C++</text>
+
+  <text x="24" y="108" font-size="10" fill="#6E7681">auto-refreshed every 6h via github actions · peak 2026-05-24 (13 commits)</text>
+</svg>

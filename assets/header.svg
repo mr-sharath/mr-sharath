@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="310" viewBox="0 0 880 310" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,monospace">
+  <style>
+    .rv{opacity:0;animation:rv .5s ease forwards}
+    @keyframes rv{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+    .bl{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+    .scan{animation:sc 7s linear infinite}@keyframes sc{from{transform:translateY(-16px)}to{transform:translateY(320px)}}
+  </style>
+  <defs>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B45309"/>
+      <stop offset="50%" stop-color="#FCD34D"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#F59E0B" stroke-opacity=".045"/>
+    </pattern>
+  </defs>
+
+  <rect width="880" height="310" fill="#050505"/>
+  <rect width="880" height="310" fill="url(#grid)"/>
+  <rect x="0.5" y="0.5" width="879" height="309" fill="none" stroke="#F59E0B" stroke-opacity=".3"/>
+
+  <!-- Corner Brackets -->
+  <path d="M1,18 V1 H18" fill="none" stroke="#FCD34D" stroke-width="2"/>
+  <path d="M862,1 H879 V18" fill="none" stroke="#FCD34D" stroke-width="2"/>
+  <path d="M1,292 V309 H18" fill="none" stroke="#FCD34D" stroke-width="2"/>
+  <path d="M862,309 H879 V292" fill="none" stroke="#FCD34D" stroke-width="2"/>
+
+  <!-- HUD Top Bar -->
+  <rect y="0" width="880" height="34" fill="#F59E0B" fill-opacity=".06"/>
+  <line x1="0" y1="34" x2="880" y2="34" stroke="#F59E0B" stroke-opacity=".35"/>
+  <text x="20" y="21" font-size="11" fill="#D97706" letter-spacing="1.5">SYS://MR-SHARATH // AGENTIC-AI &amp; ML</text>
+  <circle cx="628" cy="17" r="4" fill="#3FB950"/>
+  <text x="860" y="21" font-size="11" fill="#8B949E" text-anchor="end" letter-spacing="1">ONLINE · ALL SYSTEMS NOMINAL</text>
+
+  <!-- Terminal Intro -->
+  <text x="44" y="72" font-size="13.5" fill="#3FB950" class="rv" style="animation-delay:0.15s">$ whoami</text>
+
+  <text x="44" y="132" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="46" font-weight="900" fill="url(#amber)" letter-spacing="1">SHARATH KUMAR REDDY</text>
+
+  <text x="44" y="176" font-size="13.5" fill="#E6EDF3" class="rv" style="animation-delay:0.55s"><tspan fill="#D97706">&gt;&gt;</tspan> software engineer (agentic ai) · infinite computer solutions (verizon)</text>
+  <text x="44" y="200" font-size="13.5" fill="#E6EDF3" class="rv" style="animation-delay:0.9s"><tspan fill="#D97706">&gt;&gt;</tspan> building multi-agent architectures, mcp servers &amp; hybrid rag</text>
+  <text x="44" y="224" font-size="13.5" fill="#E6EDF3" class="rv" style="animation-delay:1.25s"><tspan fill="#D97706">&gt;&gt;</tspan> ms data science &amp; ai @ <tspan fill="#FCD34D" font-weight="bold">university of houston</tspan> · production-first</text>
+
+  <text x="44" y="264" font-size="13.5" fill="#3FB950" class="rv" style="animation-delay:1.6s">$ <tspan class="bl" fill="#FCD34D">█</tspan></text>
+
+  <rect class="scan" x="1" y="34" width="878" height="12" fill="#F59E0B" opacity=".03"/>
+  <text x="856" y="290" font-size="10" fill="#6E7681" text-anchor="end">// from research to monitored production</text>
+</svg>

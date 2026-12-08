@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="40" viewBox="0 0 880 40" font-family="'JetBrains Mono','Fira Code',ui-monospace,Menlo,monospace">
+  <rect width="880" height="40" fill="#050505"/>
+  <line x1="0" y1="0.5" x2="880" y2="0.5" stroke="#30363D"/>
+  <text x="20" y="24" font-size="11" fill="#8B949E">
+    <tspan fill="#3FB950">●</tspan> connection closed · github.com/mr-sharath · sharathlogs.in
+  </text>
+  <text x="860" y="24" text-anchor="end" font-size="10.5" fill="#6E7681">EOF</text>
+</svg>
